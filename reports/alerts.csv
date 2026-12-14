@@ -1,0 +1,951 @@
+user,timestamp,department,action,risk_score,severity,reasons
+user31,2026-03-09 00:54:31.995663,Security,file_access,65,Medium,ML consensus anomaly; Odd login hour
+user31,2026-03-16 23:29:31.995663,Security,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user31,2026-03-09 00:35:31.995663,HR,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user31,2026-03-12 00:59:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user31,2026-03-15 22:26:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user31,2026-03-15 22:44:31.995663,Sales,login,70,Medium,ML consensus anomaly; Sensitive data access
+user31,2026-03-09 22:27:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user31,2026-03-16 23:09:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user48,2026-03-03 23:11:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user48,2026-03-15 14:04:31.995663,Security,download,50,Medium,ML consensus anomaly
+user48,2026-03-09 00:23:31.995663,Engineering,logout,65,Medium,ML consensus anomaly; Odd login hour
+user48,2026-03-15 21:28:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user48,2026-03-09 00:44:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user48,2026-03-16 11:03:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user48,2026-03-15 23:00:31.995663,Engineering,logout,65,Medium,ML consensus anomaly; Odd login hour
+user48,2026-03-08 00:18:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user55,2026-03-15 23:38:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user55,2026-03-17 00:52:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user55,2026-03-16 00:59:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user55,2026-03-17 00:08:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user55,2026-03-07 23:52:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user55,2026-03-16 01:14:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user55,2026-03-09 23:19:31.995663,Security,download,65,Medium,ML consensus anomaly; Odd login hour
+user55,2026-03-09 23:15:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user55,2026-03-15 01:55:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user55,2026-03-14 23:54:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user55,2026-03-08 22:23:31.995663,HR,login,70,Medium,ML consensus anomaly; Sensitive data access
+user94,2026-03-09 21:45:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user94,2026-03-16 00:48:31.995663,Sales,download,65,Medium,ML consensus anomaly; Odd login hour
+user94,2026-03-14 00:36:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user94,2026-03-16 23:03:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user94,2026-03-08 01:10:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user94,2026-03-10 23:58:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user94,2026-03-16 23:36:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user94,2026-03-16 00:30:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user94,2026-03-14 00:12:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user94,2026-03-10 00:15:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user94,2026-03-09 22:18:31.995663,Finance,failed_login,65,Medium,ML consensus anomaly; Failed login
+user94,2026-03-12 00:29:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user94,2026-03-16 22:45:31.995663,Sales,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user94,2026-03-16 00:12:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user88,2026-03-16 00:52:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user88,2026-03-15 00:39:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user88,2026-03-10 00:21:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user88,2026-03-16 02:41:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user88,2026-03-16 23:21:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user88,2026-03-16 21:49:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user88,2026-03-08 22:39:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user88,2026-03-08 00:05:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user88,2026-03-16 01:04:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user88,2026-03-08 23:01:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user88,2026-03-08 23:09:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user88,2026-03-07 23:45:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user86,2026-03-15 00:04:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user86,2026-03-08 14:48:31.995663,HR,login,50,Medium,ML consensus anomaly
+user86,2026-03-16 00:41:31.995663,Engineering,download,65,Medium,ML consensus anomaly; Odd login hour
+user86,2026-03-14 23:13:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user77,2026-03-06 23:33:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user77,2026-03-15 23:41:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user77,2026-03-08 21:12:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user77,2026-03-09 23:42:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user77,2026-03-08 00:57:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user77,2026-03-16 23:26:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user77,2026-03-15 00:12:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user77,2026-03-07 00:26:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user77,2026-03-08 21:07:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user77,2026-03-15 22:12:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user73,2026-03-15 00:00:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user73,2026-03-17 00:09:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user73,2026-03-04 00:33:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user73,2026-03-16 00:10:31.995663,Engineering,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user73,2026-03-08 23:03:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user73,2026-03-16 01:48:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user73,2026-03-03 23:47:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user5,2026-03-16 02:44:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user5,2026-03-16 23:12:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user5,2026-03-08 00:15:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user5,2026-03-15 23:34:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user5,2026-03-16 22:57:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user5,2026-03-15 01:31:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user22,2026-03-09 10:08:31.995663,HR,download,50,Medium,ML consensus anomaly
+user22,2026-03-09 17:24:31.995663,HR,login,50,Medium,ML consensus anomaly
+user22,2026-03-16 22:37:31.995663,Security,file_access,70,Medium,ML consensus anomaly; Sensitive data access
+user22,2026-03-16 06:26:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user22,2026-03-15 23:29:31.995663,Engineering,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user22,2026-03-06 23:40:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user22,2026-03-14 23:23:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user22,2026-03-15 01:58:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user22,2026-03-08 02:32:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user22,2026-03-16 02:53:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user64,2026-03-08 02:42:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user64,2026-03-13 00:49:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user64,2026-03-15 23:59:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user64,2026-03-08 21:51:31.995663,Finance,failed_login,65,Medium,ML consensus anomaly; Failed login
+user64,2026-03-07 00:55:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user64,2026-03-08 01:48:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user64,2026-03-09 15:49:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user64,2026-03-07 23:39:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user64,2026-03-16 00:16:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user64,2026-03-10 00:00:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user64,2026-03-16 20:57:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user64,2026-03-14 23:44:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user64,2026-03-07 00:01:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user64,2026-03-09 00:13:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user25,2026-03-14 23:02:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user25,2026-03-09 23:40:31.995663,Sales,logout,65,Medium,ML consensus anomaly; Odd login hour
+user25,2026-03-03 23:18:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user24,2026-03-13 00:56:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user24,2026-03-16 20:39:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user24,2026-03-09 20:49:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user24,2026-03-03 23:00:31.995663,HR,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user24,2026-03-14 23:44:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user24,2026-03-09 01:07:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user24,2026-03-08 23:12:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user24,2026-03-15 22:17:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user24,2026-03-15 00:17:31.995663,Engineering,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user33,2026-03-17 01:34:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user33,2026-03-16 00:13:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user33,2026-03-15 00:02:31.995663,Security,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user33,2026-03-07 00:59:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user33,2026-03-15 22:28:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user33,2026-03-11 23:19:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user33,2026-03-04 00:09:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user33,2026-03-14 23:33:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user33,2026-03-09 02:59:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user33,2026-03-15 00:53:31.995663,Finance,logout,65,Medium,ML consensus anomaly; Odd login hour
+user33,2026-03-16 01:30:31.995663,Sales,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user33,2026-03-15 19:32:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user70,2026-03-16 22:47:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user70,2026-03-09 21:52:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user70,2026-03-15 23:51:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user70,2026-03-09 01:07:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user70,2026-03-08 00:55:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user70,2026-03-06 23:49:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user70,2026-03-05 23:17:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user70,2026-03-07 00:42:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user70,2026-03-15 01:14:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user70,2026-03-08 14:11:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user18,2026-03-08 23:07:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user18,2026-03-09 01:44:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user18,2026-03-16 00:37:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user18,2026-03-09 23:04:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user18,2026-03-16 00:05:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user18,2026-03-15 00:43:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user18,2026-03-16 22:24:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user35,2026-03-16 23:57:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user35,2026-03-08 01:45:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user35,2026-03-16 23:45:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user35,2026-03-14 00:42:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user35,2026-03-16 23:33:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user35,2026-03-16 04:11:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user35,2026-03-08 00:34:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user35,2026-03-16 04:59:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user35,2026-03-09 00:53:31.995663,Security,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user100,2026-03-09 13:44:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user100,2026-03-15 00:36:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user100,2026-03-09 23:20:31.995663,Finance,logout,65,Medium,ML consensus anomaly; Odd login hour
+user100,2026-03-08 21:51:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user100,2026-03-08 23:05:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user100,2026-03-09 23:48:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user100,2026-03-16 21:28:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user100,2026-03-08 01:47:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user100,2026-03-09 23:33:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user100,2026-03-16 00:08:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user100,2026-03-16 22:25:31.995663,Sales,logout,70,Medium,ML consensus anomaly; Sensitive data access
+user81,2026-03-15 23:22:31.995663,Finance,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user81,2026-03-07 22:29:31.995663,Sales,login,70,Medium,ML consensus anomaly; Sensitive data access
+user81,2026-03-08 01:02:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user81,2026-03-16 23:34:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user81,2026-03-15 22:14:31.995663,HR,login,50,Medium,ML consensus anomaly
+user81,2026-03-08 00:06:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user81,2026-03-16 23:59:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user81,2026-03-15 23:29:31.995663,Finance,download,65,Medium,ML consensus anomaly; Odd login hour
+user81,2026-03-08 00:00:31.995663,Finance,logout,65,Medium,ML consensus anomaly; Odd login hour
+user81,2026-03-16 01:50:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user81,2026-03-07 00:37:31.995663,Finance,logout,65,Medium,ML consensus anomaly; Odd login hour
+user81,2026-03-16 22:18:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user81,2026-03-16 11:04:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user81,2026-03-16 22:38:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user81,2026-03-15 01:21:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user59,2026-03-08 00:22:31.995663,Security,download,65,Medium,ML consensus anomaly; Odd login hour
+user59,2026-03-08 00:25:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user59,2026-03-08 07:36:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user59,2026-03-07 00:33:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user59,2026-03-09 00:47:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user59,2026-03-09 00:28:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user59,2026-03-08 23:38:31.995663,Security,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user59,2026-03-10 23:47:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user59,2026-03-14 23:54:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user59,2026-03-09 00:48:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user59,2026-03-16 00:21:31.995663,Security,logout,65,Medium,ML consensus anomaly; Odd login hour
+user15,2026-03-15 12:23:31.995663,Sales,download,50,Medium,ML consensus anomaly
+user15,2026-03-08 23:31:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user15,2026-03-09 21:51:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user15,2026-03-10 22:27:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user15,2026-03-14 23:57:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user15,2026-03-03 23:55:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user15,2026-03-15 23:40:31.995663,Finance,download,65,Medium,ML consensus anomaly; Odd login hour
+user15,2026-03-16 22:44:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user29,2026-03-07 00:26:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user29,2026-03-15 02:21:31.995663,Security,logout,65,Medium,ML consensus anomaly; Odd login hour
+user29,2026-03-13 00:11:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user29,2026-03-16 00:46:31.995663,HR,file_access,65,Medium,ML consensus anomaly; Odd login hour
+user29,2026-03-16 01:41:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user29,2026-03-09 01:23:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user29,2026-03-08 21:58:31.995663,HR,login,50,Medium,ML consensus anomaly
+user29,2026-03-08 22:54:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user29,2026-03-16 00:19:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user44,2026-03-09 21:19:31.995663,HR,login,50,Medium,ML consensus anomaly
+user44,2026-03-08 22:11:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user44,2026-03-09 21:22:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user44,2026-03-04 00:01:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user44,2026-03-15 23:29:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user26,2026-03-16 23:21:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user26,2026-03-09 11:36:31.995663,HR,download,50,Medium,ML consensus anomaly
+user26,2026-03-15 23:24:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user26,2026-03-15 01:00:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user26,2026-03-16 04:42:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user26,2026-03-10 01:57:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user26,2026-03-07 23:38:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user26,2026-03-10 22:01:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user26,2026-03-17 00:25:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user26,2026-03-06 23:34:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user26,2026-03-10 01:05:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user56,2026-03-09 22:40:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user56,2026-03-08 03:12:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user56,2026-03-09 00:39:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user56,2026-03-13 23:14:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user56,2026-03-14 23:49:31.995663,Security,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user56,2026-03-09 22:30:31.995663,Sales,download,70,Medium,ML consensus anomaly; Sensitive data access
+user56,2026-03-09 23:18:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user56,2026-03-08 22:43:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user62,2026-03-08 23:33:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user62,2026-03-16 23:59:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user62,2026-03-16 23:43:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user62,2026-03-08 23:56:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user62,2026-03-13 23:50:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user61,2026-03-16 08:26:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user61,2026-03-09 23:04:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user61,2026-03-08 01:20:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user61,2026-03-15 22:14:31.995663,Engineering,download,70,Medium,ML consensus anomaly; Sensitive data access
+user61,2026-03-16 15:02:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user61,2026-03-15 23:35:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user61,2026-03-08 01:43:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user61,2026-03-15 12:39:31.995663,Security,download,50,Medium,ML consensus anomaly
+user61,2026-03-09 23:58:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user75,2026-03-16 02:03:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user75,2026-03-16 23:55:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user75,2026-03-14 00:33:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user75,2026-03-16 22:08:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user75,2026-03-07 01:59:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user75,2026-03-09 00:58:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user75,2026-03-09 00:12:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user75,2026-03-16 06:17:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user75,2026-03-10 23:27:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user75,2026-03-08 02:14:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user75,2026-03-09 21:58:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user84,2026-03-09 03:19:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user84,2026-03-09 20:49:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user84,2026-03-15 23:59:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user84,2026-03-10 23:44:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user84,2026-03-16 09:46:31.995663,Security,login,50,Medium,ML consensus anomaly
+user84,2026-03-16 22:11:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user84,2026-03-15 00:22:31.995663,Sales,download,65,Medium,ML consensus anomaly; Odd login hour
+user84,2026-03-14 00:53:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user84,2026-03-08 07:36:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user84,2026-03-08 22:21:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user84,2026-03-09 23:30:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user58,2026-03-15 23:00:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user58,2026-03-15 20:21:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user58,2026-03-05 23:36:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user58,2026-03-08 23:59:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user58,2026-03-07 23:09:31.995663,Engineering,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user58,2026-03-16 00:09:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user58,2026-03-08 02:18:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user58,2026-03-15 20:04:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user58,2026-03-15 02:26:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user21,2026-03-16 22:23:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user21,2026-03-08 22:03:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user21,2026-03-09 00:19:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user21,2026-03-15 09:21:31.995663,HR,login,50,Medium,ML consensus anomaly
+user21,2026-03-09 21:32:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user21,2026-03-08 00:28:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user21,2026-03-08 02:30:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user21,2026-03-15 23:03:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user21,2026-03-15 22:08:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user21,2026-03-16 00:19:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user21,2026-03-15 00:13:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user54,2026-03-15 22:44:31.995663,Security,logout,70,Medium,ML consensus anomaly; Sensitive data access
+user54,2026-03-08 23:14:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user54,2026-03-15 01:30:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user54,2026-03-15 22:38:31.995663,Sales,file_access,50,Medium,ML consensus anomaly
+user54,2026-03-08 23:16:31.995663,Finance,download,65,Medium,ML consensus anomaly; Odd login hour
+user54,2026-03-09 02:27:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user54,2026-03-08 01:03:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user54,2026-03-08 21:22:31.995663,Sales,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user54,2026-03-15 11:03:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user32,2026-03-09 23:45:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user32,2026-03-15 02:16:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user32,2026-03-15 00:34:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user32,2026-03-09 02:55:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user32,2026-03-11 00:28:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user32,2026-03-17 00:26:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user72,2026-03-15 23:10:31.995663,Engineering,download,65,Medium,ML consensus anomaly; Odd login hour
+user72,2026-03-09 00:06:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user72,2026-03-08 23:33:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user72,2026-03-08 23:52:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user72,2026-03-09 00:54:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user72,2026-03-03 23:41:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user72,2026-03-09 13:04:31.995663,Finance,download,50,Medium,ML consensus anomaly
+user72,2026-03-15 21:22:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user72,2026-03-16 23:55:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user72,2026-03-15 03:13:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user72,2026-03-09 22:37:31.995663,Sales,download,70,Medium,ML consensus anomaly; Sensitive data access
+user72,2026-03-16 19:27:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user91,2026-03-08 22:23:31.995663,Sales,login,70,Medium,ML consensus anomaly; Sensitive data access
+user91,2026-03-08 00:57:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user91,2026-03-03 23:20:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user91,2026-03-07 23:18:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user91,2026-03-08 20:06:31.995663,Finance,failed_login,65,Medium,ML consensus anomaly; Failed login
+user91,2026-03-07 23:37:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user91,2026-03-08 03:00:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user91,2026-03-15 23:48:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user2,2026-03-06 23:31:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user2,2026-03-16 22:49:31.995663,Security,login,50,Medium,ML consensus anomaly
+user2,2026-03-09 23:50:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user2,2026-03-09 23:06:31.995663,Security,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user2,2026-03-08 00:12:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user2,2026-03-15 00:30:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user2,2026-03-14 23:31:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user2,2026-03-08 22:44:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user2,2026-03-15 21:45:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user2,2026-03-09 23:39:31.995663,HR,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user2,2026-03-16 01:10:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user74,2026-03-15 02:05:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user74,2026-03-08 13:05:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user74,2026-03-15 22:42:31.995663,Sales,logout,70,Medium,ML consensus anomaly; Sensitive data access
+user74,2026-03-15 22:18:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user74,2026-03-16 00:11:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user74,2026-03-14 23:42:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user74,2026-03-16 01:17:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user74,2026-03-08 22:21:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user74,2026-03-16 23:24:31.995663,Security,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user74,2026-03-03 23:18:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user74,2026-03-15 21:35:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user89,2026-03-09 00:26:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user89,2026-03-15 00:16:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user89,2026-03-10 01:26:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user89,2026-03-07 00:23:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user89,2026-03-11 23:47:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user89,2026-03-15 23:02:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user89,2026-03-16 08:47:31.995663,Security,login,50,Medium,ML consensus anomaly
+user89,2026-03-08 08:24:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user89,2026-03-09 00:00:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user12,2026-03-10 23:31:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user12,2026-03-09 22:26:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user12,2026-03-09 11:50:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user12,2026-03-16 23:55:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user12,2026-03-09 07:22:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user12,2026-03-16 00:15:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user23,2026-03-08 06:01:31.995663,Sales,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user23,2026-03-08 20:46:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user23,2026-03-14 01:40:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user23,2026-03-15 01:39:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user23,2026-03-15 00:48:31.995663,Engineering,logout,65,Medium,ML consensus anomaly; Odd login hour
+user23,2026-03-16 22:35:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user23,2026-03-12 00:06:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user23,2026-03-07 23:34:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user23,2026-03-14 00:50:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user23,2026-03-16 20:35:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user23,2026-03-09 23:10:31.995663,Security,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user67,2026-03-08 23:33:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user67,2026-03-08 00:06:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user67,2026-03-16 21:11:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user67,2026-03-09 00:23:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user67,2026-03-10 01:47:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user67,2026-03-08 23:55:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user67,2026-03-09 21:42:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user67,2026-03-17 00:20:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user67,2026-03-08 21:14:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user67,2026-03-08 23:05:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user8,2026-03-07 23:12:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user8,2026-03-15 00:10:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user8,2026-03-09 23:48:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user8,2026-03-09 01:43:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user8,2026-03-15 21:41:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user90,2026-03-16 09:34:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user90,2026-03-09 00:41:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user90,2026-03-16 23:34:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user90,2026-03-15 23:00:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user90,2026-03-07 23:31:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user90,2026-03-15 20:22:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user90,2026-03-08 10:46:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user57,2026-03-16 23:47:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user57,2026-03-09 23:18:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user57,2026-03-16 23:04:31.995663,HR,download,65,Medium,ML consensus anomaly; Odd login hour
+user57,2026-03-08 19:16:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user57,2026-03-15 00:00:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user57,2026-03-03 23:43:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user17,2026-03-08 10:10:31.995663,Finance,download,50,Medium,ML consensus anomaly
+user17,2026-03-09 00:08:31.995663,Sales,logout,65,Medium,ML consensus anomaly; Odd login hour
+user17,2026-03-16 02:25:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user17,2026-03-15 01:23:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user17,2026-03-09 22:39:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user17,2026-03-06 00:02:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user17,2026-03-09 03:48:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user17,2026-03-10 00:36:31.995663,Engineering,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user27,2026-03-16 01:13:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user27,2026-03-16 23:19:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user27,2026-03-09 01:50:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user27,2026-03-15 23:53:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user27,2026-03-07 23:51:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user27,2026-03-16 23:19:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user27,2026-03-09 00:16:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user27,2026-03-08 10:27:31.995663,Finance,download,50,Medium,ML consensus anomaly
+user78,2026-03-15 00:03:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user78,2026-03-09 20:02:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user78,2026-03-10 23:42:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user78,2026-03-08 23:09:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user78,2026-03-16 01:01:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user78,2026-03-09 01:19:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user78,2026-03-08 00:25:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user78,2026-03-16 23:47:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user96,2026-03-08 05:26:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user96,2026-03-08 23:22:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user96,2026-03-15 22:00:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user96,2026-03-14 00:24:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user96,2026-03-09 03:55:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user96,2026-03-15 23:45:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user96,2026-03-09 00:57:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user96,2026-03-15 01:11:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user96,2026-03-07 00:28:31.995663,Security,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user96,2026-03-11 00:12:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user96,2026-03-07 01:50:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user38,2026-03-08 00:38:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user38,2026-03-03 23:54:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user38,2026-03-08 00:18:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user38,2026-03-09 00:01:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user38,2026-03-09 23:08:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user38,2026-03-09 01:27:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user14,2026-03-09 01:10:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user14,2026-03-15 23:14:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user14,2026-03-10 00:48:31.995663,Engineering,logout,65,Medium,ML consensus anomaly; Odd login hour
+user14,2026-03-16 22:42:31.995663,Sales,file_access,70,Medium,ML consensus anomaly; Sensitive data access
+user14,2026-03-15 00:24:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user14,2026-03-16 21:13:31.995663,Security,download,50,Medium,ML consensus anomaly
+user14,2026-03-09 00:02:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user14,2026-03-08 00:53:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user14,2026-03-03 22:20:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user14,2026-03-15 07:46:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user40,2026-03-11 00:00:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user40,2026-03-15 01:50:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user40,2026-03-07 00:12:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user40,2026-03-16 00:07:31.995663,HR,logout,65,Medium,ML consensus anomaly; Odd login hour
+user40,2026-03-03 23:27:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user40,2026-03-15 12:56:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user40,2026-03-08 23:36:31.995663,Finance,download,65,Medium,ML consensus anomaly; Odd login hour
+user40,2026-03-09 23:43:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user40,2026-03-15 23:14:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user40,2026-03-08 00:59:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user40,2026-03-16 23:37:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user60,2026-03-09 22:25:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user60,2026-03-14 00:21:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user60,2026-03-09 23:25:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user60,2026-03-08 22:47:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user60,2026-03-15 02:33:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user60,2026-03-09 23:48:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user60,2026-03-08 00:12:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user60,2026-03-09 00:13:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user60,2026-03-09 03:42:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user20,2026-03-08 00:42:31.995663,Sales,download,65,Medium,ML consensus anomaly; Odd login hour
+user20,2026-03-09 01:36:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user20,2026-03-08 07:13:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user20,2026-03-16 00:42:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user16,2026-03-16 00:47:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user16,2026-03-09 00:34:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user16,2026-03-05 00:44:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user16,2026-03-15 23:40:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user16,2026-03-16 01:54:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user16,2026-03-08 07:28:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user16,2026-03-15 02:05:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user16,2026-03-09 00:39:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user16,2026-03-08 00:15:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user69,2026-03-09 22:44:31.995663,Engineering,file_access,70,Medium,ML consensus anomaly; Sensitive data access
+user69,2026-03-08 00:07:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user69,2026-03-03 23:10:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user69,2026-03-09 01:47:31.995663,Security,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user69,2026-03-08 23:17:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user69,2026-03-08 22:23:31.995663,Finance,failed_login,65,Medium,ML consensus anomaly; Failed login
+user69,2026-03-12 00:44:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user69,2026-03-16 01:24:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user69,2026-03-15 23:21:31.995663,Security,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user3,2026-03-08 02:05:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user3,2026-03-09 13:31:31.995663,HR,login,50,Medium,ML consensus anomaly
+user3,2026-03-08 01:42:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user3,2026-03-15 00:31:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user3,2026-03-14 23:14:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user3,2026-03-09 01:52:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user3,2026-03-09 00:27:31.995663,Finance,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user3,2026-03-09 21:40:31.995663,Sales,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user3,2026-03-08 00:59:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user3,2026-03-17 00:39:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user3,2026-03-16 21:48:31.995663,Sales,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user3,2026-03-15 23:11:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user3,2026-03-16 23:10:31.995663,Finance,download,65,Medium,ML consensus anomaly; Odd login hour
+user3,2026-03-14 23:48:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user3,2026-03-09 01:39:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user3,2026-03-16 23:06:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user3,2026-03-09 00:00:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user30,2026-03-16 23:50:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user30,2026-03-08 23:54:31.995663,Security,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user30,2026-03-08 00:23:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user30,2026-03-14 00:39:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user30,2026-03-09 00:40:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user30,2026-03-09 01:01:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user30,2026-03-08 23:11:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user30,2026-03-08 22:45:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user30,2026-03-03 23:55:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user30,2026-03-07 23:18:31.995663,Engineering,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user30,2026-03-16 01:49:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user30,2026-03-14 22:20:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user51,2026-03-09 01:09:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user51,2026-03-15 14:57:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user51,2026-03-10 23:39:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user51,2026-03-16 22:43:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user51,2026-03-16 23:07:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user51,2026-03-15 09:14:31.995663,Security,login,50,Medium,ML consensus anomaly
+user51,2026-03-04 23:43:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user51,2026-03-16 00:13:31.995663,Sales,logout,65,Medium,ML consensus anomaly; Odd login hour
+user51,2026-03-08 15:53:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user51,2026-03-16 22:09:31.995663,Finance,download,70,Medium,ML consensus anomaly; Sensitive data access
+user13,2026-03-08 23:11:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user13,2026-03-09 21:02:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user13,2026-03-08 11:27:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user13,2026-03-15 00:44:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user13,2026-03-15 11:36:31.995663,HR,download,50,Medium,ML consensus anomaly
+user13,2026-03-16 01:20:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user13,2026-03-09 04:26:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user13,2026-03-09 01:43:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user13,2026-03-16 23:31:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user13,2026-03-16 01:32:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user13,2026-03-16 00:10:31.995663,Engineering,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user13,2026-03-09 23:13:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user13,2026-03-13 00:36:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user1,2026-03-08 01:13:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user1,2026-03-16 21:35:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user1,2026-03-17 00:38:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user1,2026-03-08 02:59:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user1,2026-03-03 23:19:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user1,2026-03-09 00:10:31.995663,Sales,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user1,2026-03-07 00:41:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user1,2026-03-16 23:57:31.995663,Engineering,logout,65,Medium,ML consensus anomaly; Odd login hour
+user1,2026-03-15 23:04:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user1,2026-03-15 01:20:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user19,2026-03-16 22:13:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user19,2026-03-15 01:51:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user19,2026-03-08 00:58:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user19,2026-03-08 23:13:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user19,2026-03-09 07:07:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user19,2026-03-16 01:35:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user19,2026-03-09 22:07:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user19,2026-03-15 21:09:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user19,2026-03-15 00:11:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user19,2026-03-08 23:12:31.995663,HR,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user19,2026-03-16 22:03:31.995663,HR,login,70,Medium,ML consensus anomaly; Sensitive data access
+user66,2026-03-15 22:30:31.995663,Sales,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user66,2026-03-09 01:14:31.995663,Engineering,download,65,Medium,ML consensus anomaly; Odd login hour
+user66,2026-03-11 00:28:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user66,2026-03-15 03:32:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user66,2026-03-15 01:26:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user66,2026-03-17 00:28:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user66,2026-03-15 02:57:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user66,2026-03-15 23:43:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user80,2026-03-17 00:40:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user80,2026-03-15 23:52:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user80,2026-03-08 21:48:31.995663,HR,download,70,Medium,ML consensus anomaly; Sensitive data access
+user80,2026-03-16 00:11:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user80,2026-03-09 01:35:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user80,2026-03-09 00:31:31.995663,Sales,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user80,2026-03-15 22:29:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user80,2026-03-13 23:49:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user46,2026-03-16 23:23:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user46,2026-03-14 23:37:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user46,2026-03-15 01:25:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user46,2026-03-08 00:12:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user46,2026-03-09 00:54:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user46,2026-03-16 23:25:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user46,2026-03-08 00:03:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user46,2026-03-08 22:02:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user50,2026-03-16 14:33:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user50,2026-03-15 23:17:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user50,2026-03-15 23:18:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user50,2026-03-11 23:28:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user50,2026-03-15 23:16:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user50,2026-03-16 23:26:31.995663,Engineering,download,65,Medium,ML consensus anomaly; Odd login hour
+user50,2026-03-09 22:25:31.995663,Sales,logout,70,Medium,ML consensus anomaly; Sensitive data access
+user53,2026-03-09 23:02:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user53,2026-03-09 09:02:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user53,2026-03-08 02:24:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user53,2026-03-15 23:33:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user53,2026-03-17 00:02:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user53,2026-03-08 19:55:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user53,2026-03-07 23:22:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user53,2026-03-15 20:41:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user53,2026-03-09 07:41:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user53,2026-03-13 23:25:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user53,2026-03-15 02:16:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user53,2026-03-09 01:15:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user53,2026-03-08 19:33:31.995663,Sales,failed_login,65,Medium,ML consensus anomaly; Failed login
+user53,2026-03-16 23:24:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user93,2026-03-09 23:35:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user93,2026-03-08 00:43:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user93,2026-03-15 22:31:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user93,2026-03-16 00:10:31.995663,Sales,download,65,Medium,ML consensus anomaly; Odd login hour
+user93,2026-03-09 02:17:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user93,2026-03-08 00:32:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user93,2026-03-08 05:40:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user93,2026-03-15 01:39:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user93,2026-03-09 23:53:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user45,2026-03-15 23:58:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user45,2026-03-08 21:09:31.995663,Finance,download,70,Medium,ML consensus anomaly; Sensitive data access
+user45,2026-03-07 00:31:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user45,2026-03-08 20:22:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user45,2026-03-04 23:53:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user45,2026-03-16 23:21:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user45,2026-03-05 23:42:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user45,2026-03-08 02:49:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user45,2026-03-15 02:02:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user45,2026-03-04 23:23:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user45,2026-03-08 02:13:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user45,2026-03-07 00:11:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user45,2026-03-14 00:35:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user45,2026-03-16 13:00:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user45,2026-03-15 02:29:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user82,2026-03-15 23:40:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user82,2026-03-09 00:10:31.995663,HR,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user82,2026-03-10 00:42:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user82,2026-03-16 22:59:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user82,2026-03-09 21:06:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user82,2026-03-15 00:40:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user82,2026-03-15 22:07:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user82,2026-03-15 23:38:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user82,2026-03-16 22:41:31.995663,Sales,login,70,Medium,ML consensus anomaly; Sensitive data access
+user76,2026-03-08 00:01:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user76,2026-03-16 22:17:31.995663,Finance,failed_login,65,Medium,ML consensus anomaly; Failed login
+user76,2026-03-04 23:53:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user76,2026-03-16 23:24:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user76,2026-03-14 00:22:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user76,2026-03-16 11:17:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user76,2026-03-07 23:22:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user76,2026-03-16 22:56:31.995663,Engineering,download,70,Medium,ML consensus anomaly; Sensitive data access
+user76,2026-03-07 23:29:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user76,2026-03-15 00:44:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user76,2026-03-09 00:28:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user76,2026-03-08 01:24:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user76,2026-03-09 21:30:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user76,2026-03-09 01:15:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user68,2026-03-09 02:01:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user68,2026-03-08 21:19:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user68,2026-03-16 01:07:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user68,2026-03-09 23:57:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user68,2026-03-08 07:22:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user68,2026-03-13 23:21:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user68,2026-03-08 01:44:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user65,2026-03-07 23:12:31.995663,Security,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user65,2026-03-06 00:25:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user65,2026-03-08 00:47:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user65,2026-03-15 03:58:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user65,2026-03-08 01:11:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user65,2026-03-15 08:32:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user65,2026-03-15 00:34:31.995663,HR,logout,65,Medium,ML consensus anomaly; Odd login hour
+user65,2026-03-07 00:40:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user65,2026-03-09 23:27:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user65,2026-03-05 23:27:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user42,2026-03-15 02:17:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user42,2026-03-16 00:50:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user42,2026-03-08 01:38:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user42,2026-03-08 22:31:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user42,2026-03-08 00:41:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user42,2026-03-09 13:19:31.995663,Finance,download,50,Medium,ML consensus anomaly
+user42,2026-03-14 00:49:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user42,2026-03-09 23:20:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user42,2026-03-16 23:05:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user87,2026-03-08 23:23:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user87,2026-03-08 23:44:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user87,2026-03-15 09:24:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user87,2026-03-09 22:38:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user87,2026-03-15 00:20:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user87,2026-03-08 21:19:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user85,2026-03-08 23:16:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user85,2026-03-15 23:51:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user85,2026-03-09 01:31:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user85,2026-03-09 22:04:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user85,2026-03-15 01:30:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user85,2026-03-10 23:44:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user85,2026-03-15 00:04:31.995663,Sales,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user85,2026-03-08 02:15:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user85,2026-03-16 23:06:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user85,2026-03-16 01:13:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user85,2026-03-09 23:44:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user85,2026-03-16 23:30:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user85,2026-03-09 00:16:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user71,2026-03-04 23:16:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user71,2026-03-14 23:51:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user71,2026-03-14 23:18:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user71,2026-03-09 23:28:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user71,2026-03-08 23:23:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user6,2026-03-09 23:46:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user6,2026-03-09 07:16:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user6,2026-03-15 03:12:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user6,2026-03-15 21:35:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user6,2026-03-09 21:22:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user6,2026-03-09 00:35:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user6,2026-03-16 22:06:31.995663,Sales,login,70,Medium,ML consensus anomaly; Sensitive data access
+user39,2026-03-16 04:25:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user39,2026-03-09 00:51:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user39,2026-03-15 00:46:31.995663,Security,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user39,2026-03-08 00:32:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user39,2026-03-09 00:15:31.995663,Sales,logout,65,Medium,ML consensus anomaly; Odd login hour
+user39,2026-03-16 20:40:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user39,2026-03-08 19:17:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user39,2026-03-16 07:57:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user39,2026-03-08 00:40:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user39,2026-03-16 23:38:31.995663,Engineering,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user39,2026-03-04 23:40:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user39,2026-03-08 00:22:31.995663,HR,file_access,65,Medium,ML consensus anomaly; Odd login hour
+user39,2026-03-15 23:51:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user39,2026-03-16 08:01:31.995663,HR,login,50,Medium,ML consensus anomaly
+user49,2026-03-16 00:23:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user49,2026-03-06 23:47:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user49,2026-03-09 00:32:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user49,2026-03-09 00:38:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user49,2026-03-09 02:56:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user49,2026-03-09 00:33:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user49,2026-03-07 23:55:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user49,2026-03-08 22:21:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user49,2026-03-16 23:22:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user49,2026-03-03 23:50:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user83,2026-03-16 00:27:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user83,2026-03-16 22:47:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user83,2026-03-09 23:27:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user83,2026-03-16 23:56:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user83,2026-03-17 00:59:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user4,2026-03-09 01:02:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user4,2026-03-16 23:42:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user4,2026-03-15 00:51:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user4,2026-03-07 23:09:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user4,2026-03-09 21:33:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user4,2026-03-09 10:04:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user4,2026-03-08 00:42:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user4,2026-03-09 16:25:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user4,2026-03-07 00:24:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user4,2026-03-10 23:03:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user4,2026-03-15 22:40:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user4,2026-03-10 23:49:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user4,2026-03-14 00:09:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user63,2026-03-07 00:43:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user63,2026-03-08 23:00:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user63,2026-03-08 08:37:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user63,2026-03-07 23:08:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user63,2026-03-15 01:14:31.995663,Security,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user63,2026-03-08 22:35:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user63,2026-03-08 23:32:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user63,2026-03-09 00:51:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user63,2026-03-16 23:03:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user34,2026-03-13 23:03:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user34,2026-03-16 20:43:31.995663,Sales,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user34,2026-03-15 23:15:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user34,2026-03-10 23:15:31.995663,Engineering,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user34,2026-03-09 09:59:31.995663,Security,login,50,Medium,ML consensus anomaly
+user34,2026-03-15 22:09:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user34,2026-03-15 23:36:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user34,2026-03-15 00:04:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user34,2026-03-15 21:37:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user34,2026-03-07 23:54:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user9,2026-03-09 22:03:31.995663,Finance,download,70,Medium,ML consensus anomaly; Sensitive data access
+user9,2026-03-08 23:30:31.995663,Sales,login,65,Medium,ML consensus anomaly; Odd login hour
+user9,2026-03-08 00:26:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user9,2026-03-08 23:16:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user9,2026-03-10 23:02:31.995663,Engineering,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user9,2026-03-08 01:23:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user43,2026-03-15 23:41:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user43,2026-03-15 22:39:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user43,2026-03-03 23:57:31.995663,Finance,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user43,2026-03-15 06:12:31.995663,HR,failed_login,65,Medium,ML consensus anomaly; Failed login
+user43,2026-03-15 00:10:31.995663,Finance,download,65,Medium,ML consensus anomaly; Odd login hour
+user43,2026-03-16 21:57:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user43,2026-03-15 05:00:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user43,2026-03-15 13:02:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user43,2026-03-16 01:56:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user43,2026-03-16 20:18:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user43,2026-03-03 23:40:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user43,2026-03-09 00:24:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user43,2026-03-16 00:54:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user43,2026-03-11 23:18:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user95,2026-03-09 00:58:31.995663,Engineering,download,65,Medium,ML consensus anomaly; Odd login hour
+user95,2026-03-15 13:48:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user95,2026-03-16 23:58:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user95,2026-03-16 23:10:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user95,2026-03-15 22:39:31.995663,Security,login,70,Medium,ML consensus anomaly; Sensitive data access
+user95,2026-03-15 07:10:31.995663,Finance,failed_login,65,Medium,ML consensus anomaly; Failed login
+user95,2026-03-08 23:29:31.995663,Engineering,login,65,Medium,ML consensus anomaly; Odd login hour
+user95,2026-03-08 00:07:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user95,2026-03-15 23:56:31.995663,Engineering,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user36,2026-03-08 23:05:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user36,2026-03-15 23:01:31.995663,Finance,file_access,65,Medium,ML consensus anomaly; Odd login hour
+user36,2026-03-16 14:23:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user36,2026-03-08 23:22:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user36,2026-03-15 21:09:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user36,2026-03-10 23:10:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user36,2026-03-09 22:03:31.995663,Engineering,download,70,Medium,ML consensus anomaly; Sensitive data access
+user36,2026-03-15 22:30:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user36,2026-03-16 00:48:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user36,2026-03-09 23:25:31.995663,Security,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user36,2026-03-03 23:13:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user36,2026-03-03 23:14:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user36,2026-03-15 01:46:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user98,2026-03-06 23:09:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user98,2026-03-04 23:55:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user98,2026-03-08 22:58:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user98,2026-03-08 19:56:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user98,2026-03-08 23:18:31.995663,Sales,download,65,Medium,ML consensus anomaly; Odd login hour
+user98,2026-03-15 01:23:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user98,2026-03-15 00:05:31.995663,Engineering,file_access,65,Medium,ML consensus anomaly; Odd login hour
+user47,2026-03-08 21:13:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user47,2026-03-17 00:57:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user47,2026-03-16 22:50:31.995663,HR,login,70,Medium,ML consensus anomaly; Sensitive data access
+user47,2026-03-08 01:59:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user47,2026-03-08 23:47:31.995663,HR,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user47,2026-03-16 02:22:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user47,2026-03-15 22:18:31.995663,HR,login,50,Medium,ML consensus anomaly
+user47,2026-03-15 01:58:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user47,2026-03-09 00:12:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user47,2026-03-08 23:56:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user47,2026-03-14 00:45:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user47,2026-03-15 00:13:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user47,2026-03-16 23:10:31.995663,HR,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user47,2026-03-04 00:31:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user47,2026-03-15 22:27:31.995663,Engineering,download,70,Medium,ML consensus anomaly; Sensitive data access
+user99,2026-03-07 00:22:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user99,2026-03-16 23:30:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user99,2026-03-08 13:15:31.995663,HR,login,50,Medium,ML consensus anomaly
+user99,2026-03-16 00:11:31.995663,Finance,file_access,65,Medium,ML consensus anomaly; Odd login hour
+user99,2026-03-08 00:28:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user99,2026-03-15 23:39:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user99,2026-03-16 09:01:31.995663,Sales,login,50,Medium,ML consensus anomaly
+user99,2026-03-15 00:20:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user99,2026-03-15 22:27:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user52,2026-03-04 23:04:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user52,2026-03-15 01:41:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user52,2026-03-17 00:25:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user52,2026-03-05 23:49:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user52,2026-03-13 23:22:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user52,2026-03-14 23:31:31.995663,Security,logout,65,Medium,ML consensus anomaly; Odd login hour
+user52,2026-03-15 06:51:31.995663,Engineering,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user52,2026-03-04 23:38:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user52,2026-03-15 20:59:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user52,2026-03-16 22:30:31.995663,Engineering,file_access,50,Medium,ML consensus anomaly
+user52,2026-03-16 22:45:31.995663,Finance,file_access,70,Medium,ML consensus anomaly; Sensitive data access
+user52,2026-03-08 13:20:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user52,2026-03-09 22:58:31.995663,HR,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user92,2026-03-16 01:26:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user92,2026-03-17 00:49:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user92,2026-03-03 23:17:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user92,2026-03-14 23:32:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user92,2026-03-15 23:15:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user92,2026-03-05 00:30:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user92,2026-03-09 00:56:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user92,2026-03-16 00:48:31.995663,Security,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user41,2026-03-14 22:27:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user41,2026-03-16 01:57:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user41,2026-03-07 22:41:31.995663,Engineering,failed_login,65,Medium,ML consensus anomaly; Failed login
+user41,2026-03-17 00:06:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user41,2026-03-09 11:44:31.995663,Finance,download,50,Medium,ML consensus anomaly
+user41,2026-03-08 00:47:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user41,2026-03-06 23:19:31.995663,Sales,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user41,2026-03-13 23:12:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user41,2026-03-16 00:45:31.995663,Finance,logout,65,Medium,ML consensus anomaly; Odd login hour
+user41,2026-03-15 23:52:31.995663,Security,logout,65,Medium,ML consensus anomaly; Odd login hour
+user97,2026-03-15 23:12:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user97,2026-03-15 22:57:31.995663,Finance,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user97,2026-03-16 23:48:31.995663,Engineering,download,65,Medium,ML consensus anomaly; Odd login hour
+user97,2026-03-08 00:45:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user97,2026-03-15 22:19:31.995663,Finance,login,70,Medium,ML consensus anomaly; Sensitive data access
+user97,2026-03-08 23:01:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user97,2026-03-15 00:40:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user28,2026-03-08 00:26:31.995663,Sales,logout,65,Medium,ML consensus anomaly; Odd login hour
+user28,2026-03-06 00:37:31.995663,HR,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user28,2026-03-13 00:25:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user28,2026-03-08 23:16:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user28,2026-03-16 00:36:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user28,2026-03-15 23:19:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user28,2026-03-16 22:33:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user28,2026-03-15 00:20:31.995663,HR,login,65,Medium,ML consensus anomaly; Odd login hour
+user28,2026-03-09 00:35:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user28,2026-03-09 23:42:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user28,2026-03-07 00:44:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user7,2026-03-07 22:51:31.995663,Engineering,login,70,Medium,ML consensus anomaly; Sensitive data access
+user7,2026-03-15 00:10:31.995663,HR,file_access,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user7,2026-03-15 00:05:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user7,2026-03-03 23:17:31.995663,HR,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user7,2026-03-16 23:51:31.995663,Security,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user7,2026-03-10 23:47:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user7,2026-03-15 23:52:31.995663,Sales,download,65,Medium,ML consensus anomaly; Odd login hour
+user7,2026-03-15 20:10:31.995663,Sales,login,70,Medium,ML consensus anomaly; Sensitive data access
+user7,2026-03-09 14:45:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user7,2026-03-08 00:43:31.995663,Finance,login,65,Medium,ML consensus anomaly; Odd login hour
+user7,2026-03-08 02:49:31.995663,Security,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user7,2026-03-10 23:11:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user7,2026-03-08 00:07:31.995663,Engineering,logout,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user7,2026-03-09 00:40:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user7,2026-03-16 23:26:31.995663,Engineering,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user79,2026-03-09 00:45:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user79,2026-03-08 23:47:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user79,2026-03-16 23:04:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user79,2026-03-14 00:41:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user79,2026-03-09 23:07:31.995663,Security,login,65,Medium,ML consensus anomaly; Odd login hour
+user79,2026-03-15 00:43:31.995663,Engineering,download,65,Medium,ML consensus anomaly; Odd login hour
+user79,2026-03-16 23:00:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user79,2026-03-08 01:21:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user79,2026-03-16 00:54:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user79,2026-03-08 10:56:31.995663,HR,login,50,Medium,ML consensus anomaly
+user79,2026-03-08 23:48:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user10,2026-03-16 22:23:31.995663,Security,failed_login,85,High,ML consensus anomaly; Sensitive data access; Failed login
+user10,2026-03-09 00:29:31.995663,Finance,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user10,2026-03-09 23:30:31.995663,HR,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user10,2026-03-17 00:03:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user10,2026-03-05 00:30:31.995663,Security,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user10,2026-03-08 00:50:31.995663,Engineering,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user10,2026-03-16 00:31:31.995663,Finance,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user10,2026-03-09 09:45:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user10,2026-03-09 11:16:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user10,2026-03-17 00:00:31.995663,Engineering,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user11,2026-03-15 22:01:31.995663,HR,login,70,Medium,ML consensus anomaly; Sensitive data access
+user11,2026-03-08 01:06:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user11,2026-03-08 00:11:31.995663,Finance,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user11,2026-03-15 00:46:31.995663,HR,logout,65,Medium,ML consensus anomaly; Odd login hour
+user11,2026-03-08 11:36:31.995663,Security,download,50,Medium,ML consensus anomaly
+user11,2026-03-15 14:09:31.995663,Engineering,login,50,Medium,ML consensus anomaly
+user11,2026-03-09 01:34:31.995663,Sales,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user11,2026-03-16 01:08:31.995663,HR,login,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user11,2026-03-16 00:37:31.995663,Sales,download,85,High,ML consensus anomaly; Odd login hour; Sensitive data access
+user37,2026-03-14 23:30:31.995663,Sales,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user37,2026-03-15 12:53:31.995663,Finance,login,50,Medium,ML consensus anomaly
+user37,2026-03-08 01:56:31.995663,Finance,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user37,2026-03-15 22:31:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user37,2026-03-16 01:42:31.995663,Engineering,failed_login,100,High,ML consensus anomaly; Odd login hour; Sensitive data access; Failed login
+user37,2026-03-16 21:34:31.995663,Security,failed_login,65,Medium,ML consensus anomaly; Failed login
+user37,2026-03-15 00:37:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
+user37,2026-03-11 00:30:31.995663,Sales,failed_login,80,Medium,ML consensus anomaly; Odd login hour; Failed login
